@@ -1,0 +1,30 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+}
+div {
+  display: block;
+}
+button {
+  margin: 2px;
+  width: 5rem;
+  height: 2.5rem;
+  cursor: pointer;
+  background: white;
+  border-radius: 5px;
+}
+button:hover:enabled {
+  color: cadetblue;
+  border: 2px solid cadetblue;
+}
+button.time {
+  cursor: default;
+}
+h2 {
+  width: 100%;
+  text-align: center;
+}
